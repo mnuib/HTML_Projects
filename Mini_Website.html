@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name='description' content='Munib Ullah ki portfolio website'>
+    <title>Munib Ullah-Web Developer</title>
+</head>
+
+<body>
+    <!--Header and Navigation-->
+    <header>
+        <h1>Munib Ullah</h1>
+        <p>Beginner Web Developer | Islamabad, Pakistan</p>
+    </header>
+    <!--Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!--Main Content -->
+    <main>
+        <section id="home">
+            <h2>Welcome to My Portfolio</h2>
+            <img src="https://via.placeholder.com/150" alt="Profile Picture" style="width:150px;height:150px;">
+            <p>Hi! I'm <strong>Munib Ullah</strong>, a passionate beginner web developer. This is my portfolio website
+                where I showcase my skills and projects.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a self-taught web developer with a strong interest in creating responsive and user-friendly
+                websites. I have experience with HTML, CSS, and JavaScript, and I am eager to learn more about web
+                development.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Responsive Design</li>
+                <li>Version Control (Git)</li>
+            </ul>
+            <table border="1">
+                <tr>
+                    <th>Skill</th>
+                    <th>Proficiency</th>
+                </tr>
+                <tr>
+                    <td>HTML5</td>
+                    <td>Intermediate</td>
+                </tr>
+                <tr>
+                    <td>CSS3</td>
+                    <td>Intermediate</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Beginner</td>
+                </tr>
+            </table>
+        </section>
+        <!--Contact Section-->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="/send" method="POST">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br><br>
+                <input type="submit" value="Send">
+            </form>
+        </section>
+        <!---Footer -->
+        <footer>
+            <p>&copy; 2023 Munib Ullah. All rights reserved.</p>
+            <p>Connect with me on <a href="https://www.linkedin.com/in/munib-ullah" target="_blank">LinkedIn</a> and <a
+                    href="https://github.com/munibullah" target="_blank">GitHub</a>.</p>
+                    <p><a href='mailto:munibullah03@gmail.com'>Email Me</a></p>
+        </footer>
+    </main>
+</body>
+
+</html>
